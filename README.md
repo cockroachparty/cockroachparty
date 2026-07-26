@@ -1,4 +1,4 @@
-# 🪳 Cockroach Party | कॉकरोच जनता पार्टी
+# 🪳 Cockroach Janta Party | कॉकरोच जनता पार्टी
 
 <div align="center">
 
